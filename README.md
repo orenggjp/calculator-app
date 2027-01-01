@@ -15,17 +15,17 @@ dark-themed UI
 calculation history
 
 ## tech used
-Java - calculation engine
-Kotlin - desktop graphic interface
-Gradle - build automation and dependency management
-JUnit 5 - automated unit testing
-Java Swing - graphical UI
+- Java - calculation engine
+- Kotlin - desktop graphic interface
+- Gradle - build automation and dependency management
+- JUnit 5 - automated unit testing
+- Java Swing - graphical UI
 
 ## project structure
-CalculatorEngine.java - mathematical operations
-CalculatorEngineTest.java - automated tests
-Main.kt - application entry point
-CalculatorWindow.kt - calculator interface and interaction logic
+- CalculatorEngine.java - mathematical operations
+- CalculatorEngineTest.java - automated tests
+- Main.kt - application entry point
+- CalculatorWindow.kt - calculator interface and interaction logic
 
 ## project run
 1. open the project in IntelliJ IDEA
