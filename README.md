@@ -6,13 +6,13 @@ more stuff will be added, changed, implemented, or integrated later on.
 this is only a 4-function calculator. will eventually get to scientific, then graphing (TI-84 Plus CE or the EVO.)
 
 ## features:
-addition, subtraction, multiplication, and division
-decimal number support
-division-by-zero error handling
-clear and backspace buttons (dont believe that computer keyboards wont work for this, so you gotta use the touchpad or mouse to press the buttons)
-calc keyboard input (not talking about the computer/laptop keyboard functioning for the buttons)
-dark-themed UI
-calculation history
+- addition, subtraction, multiplication, and division
+- decimal number support
+- division-by-zero error handling
+- clear and backspace buttons (dont believe that computer keyboards wont work for this, so you gotta use the touchpad or mouse to press the buttons)
+- calc keyboard input (not talking about the computer/laptop keyboard functioning for the buttons)
+- dark-themed UI
+- calculation history
 
 ## tech used
 - Java - calculation engine
